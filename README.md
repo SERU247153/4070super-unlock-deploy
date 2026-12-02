@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="RTX 4070 SUPER — GPU UNLOCK" width="100%">
+  <img src="assets/banner_hero.png" alt="RTX 4070 SUPER — GPU UNLOCK" width="100%">
 </p>
 
 <p align="center">
@@ -8,6 +8,12 @@
   <img src="https://img.shields.io/badge/Runtime-Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Workload-PyTorch%20%7C%20Jupyter-EE4C2C" alt="PyTorch">
   <img src="https://img.shields.io/badge/status-ready--to--deploy-22c55e" alt="status">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BF16-+92%25%20%E2%86%97-22c55e?style=for-the-badge" alt="+92% BF16">
+  <img src="https://img.shields.io/badge/FP16-+81%25%20%E2%86%97-22c55e?style=for-the-badge" alt="+81% FP16">
+  <img src="https://img.shields.io/badge/FlashAttention-215.3%20TFLOPS-8B5CF6?style=for-the-badge" alt="215.3 TFLOPS">
 </p>
 
 <p align="center">
@@ -37,19 +43,16 @@ NVIDIA는 GeForce 카드의 **FP16 / BF16 / TF32 텐서 연산을 의도적으�
 
 **언록 전/후 GEMM 처리량** (8192³, FP32 누적, 클럭 2505 MHz 고정) — BF16 69.1 → 132.9 TFLOPS (+92%):
 
-![언록 전후 GEMM](assets/chart_unlock.png)
-
-**전력 제한별 처리량** — 180W에서 이미 최대 성능에 도달 (24/7 운영 스위트 스팟):
-
-![전력 스윕](assets/chart_power_sweep.png)
-
-**클럭별 처리량과 효율** — 풀부하 클럭은 ~2400 MHz에서 포화, 효율 93~97%:
-
-![클럭 스윕](assets/chart_clock_sweep.png)
-
-**FlashAttention 2 처리량** (BF16, causal) — 전 구간이 잠긴 상태 상한(≈71 TFLOPS) 상회:
-
-![FlashAttention](assets/chart_attention.png)
+<table>
+<tr>
+<td align="center"><img src="assets/chart_unlock.png" width="400"/><br/><b>전·후 비교</b></td>
+<td align="center"><img src="assets/chart_power_sweep.png" width="400"/><br/><b>전력 스윕</b> (180W 스위트 스팟)</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/chart_clock_sweep.png" width="400"/><br/><b>클럭 스윕</b> (효율 93~97%)</td>
+<td align="center"><img src="assets/chart_attention.png" width="400"/><br/><b>FlashAttention</b> (잠김 상한 ≈71 TFLOPS 상회)</td>
+</tr>
+</table>
 
 원본 데이터는 `results/*.json`에 있으며, `python3 scripts/make_charts.py`로 그래프를 재생성할 수 있습니다.
 
