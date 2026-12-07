@@ -175,7 +175,7 @@ sudo reboot
 
 ## 🔗 참고
 
-- 📄 [기술 보고서 (논문 스타일)](docs/technical-report.md) — 설계·구현·실험 방법론 + 실측 데이터
+- 📄 [기술 보고서](docs/technical-report.md) — 설계·구현·실험 방법론 + 실측 데이터
 - 🛠️ [트러블슈팅 가이드](docs/troubleshooting.md) — 실전 실패 3종과 검증된 복구 절차
 - 📓 [실전 배포 일지](docs/deployment-log.md) — 대상 서버 배포 기록
 - [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) — 원본 프로젝트 (⭐ 13.9k)
